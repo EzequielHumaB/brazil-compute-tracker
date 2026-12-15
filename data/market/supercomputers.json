@@ -1,0 +1,6 @@
+[
+ {"system":"Santos Dumont","operator":"LNCC","location":"Petrópolis, RJ","pflops":18.85,"status":"Operational","year":"2025 upgrade","cost":"US$19.4M upgrade","note":"Eviden hardware, Nvidia H100 partition; co-funded with Petrobras. Agência Brasil cites 27 PF.","source":"datacenterdynamics.com"},
+ {"system":"Pégaso","operator":"Petrobras","location":"Rio de Janeiro, RJ","pflops":21,"status":"Operational","year":"2022","cost":"Not disclosed","note":"Corporate system for oil and gas workloads.","source":"brazilianfinance.com"},
+ {"system":"PBIA AI supercomputer","operator":"LNCC","location":"Natal, RN","pflops":7200,"status":"Planned","year":"Jul 2027","cost":"~US$190M","note":"AI-precision figure, not comparable with FP64 rankings. Funded by FNDCT.","source":"agenciabrasil.ebc.com.br"},
+ {"system":"Campinas exascale","operator":"São Paulo state (PPP)","location":"Campinas, SP","pflops":1000,"status":"Proposed","year":"Tender 2028","cost":"US$600M","note":"11 MW; 30% state use, 70% leased to private sector.","source":"brazilianfinance.com"}
+]

@@ -1,0 +1,112 @@
+[
+{
+"date": "2026-12",
+"item": "Redata decree and ordinance",
+"why": "Will set the qualification procedure, the product lists and which energy counts (natural gas likely in). The government's target is now the end of December.",
+"status": "Expected",
+"source": "ipnews.com.br; tvsimbrasil.com.br",
+"checked": "2026-12-09",
+"changed": "2026-12-09",
+"change_note": "Missed the November target; the government now says by year end."
+},
+{
+"date": "2026-12",
+"item": "Redata PIS/Cofins and IPI relief expires (31 Dec)",
+"why": "After this date only the Import Tax suspension remains. Without the decree, the relief may lapse unused.",
+"status": "Scheduled",
+"source": "conjur.com.br; tvsimbrasil.com.br",
+"checked": "2026-12-09",
+"changed": "2026-12-09",
+"change_note": "At risk of expiring before the decree makes it usable."
+},
+{
+"date": "2027-01",
+"item": "PNAST: registration for the next access season (4-18 Jan)",
+"why": "Projects that need transmission capacity must register in this window. Admission by 2 Feb; competitive round 4-6 May 2027.",
+"status": "Scheduled",
+"source": "ons.org.br",
+"checked": "2026-12-09",
+"changed": "2026-12-09",
+"change_note": "Dates confirmed in the ONS schedule published 4 Dec 2026."
+},
+{
+"date": "",
+"item": "STF: challenges to the licensing laws (ADIs 7913, 7916, 7919; ADC 102)",
+"why": "Cover the General Licensing Law and the Special Environmental Licence law. A virtual judgment was scheduled for 27 Nov-4 Dec 2026; no outcome reported by 9 Dec.",
+"status": "Pending",
+"source": "blog.amblegis.com.br",
+"checked": "2026-12-09",
+"changed": "2026-12-09",
+"change_note": "Judgment was scheduled; result not yet reported. Now also covers Lei 15.300/2025."
+},
+{
+"date": "",
+"item": "STF: when the foreign rural land ruling takes effect",
+"why": "The merits were decided on 23 Apr 2026. Motions ask the court to apply the ruling only going forward; if rejected, past deals without INCRA approval could be void.",
+"status": "Pending",
+"source": "conjur.com.br; sinoregmg.org.br",
+"checked": "2026-12-09",
+"changed": "",
+"change_note": ""
+},
+{
+"date": "",
+"item": "ANEEL transition rule for queued large loads (CP 36/2026)",
+"why": "Comments closed 22 Nov 2026. Would let consumers already in the queue, with requests filed by 22 Jan 2026, keep staged access.",
+"status": "Proposed",
+"source": "gov.br/aneel; cenarioenergia.com.br",
+"checked": "2026-12-09",
+"changed": "2026-12-09",
+"change_note": "Comment period closed; awaiting ANEEL's decision."
+},
+{
+"date": "",
+"item": "PDL 1.207/2025 to suspend the PNAST decree",
+"why": "Would undo the access-season model if passed. No vote reported.",
+"status": "Bill",
+"source": "legis.senado.leg.br",
+"checked": "2026-12-09",
+"changed": "",
+"change_note": ""
+},
+{
+"date": "",
+"item": "PL 6218/2026 to write PNAST rules into law",
+"why": "Would give the access-season model a statutory basis, answering claims that the decree overreached.",
+"status": "Bill",
+"source": "atlaspublico.com.br",
+"checked": "2026-12-09",
+"changed": "2026-12-09",
+"change_note": "New bill found in this check."
+},
+{
+"date": "",
+"item": "Anatel decision on data center certification (Res. 780/2025, art. 6)",
+"why": "The suspended article could return in a form aligned with Redata.",
+"status": "Suspended",
+"source": "teletime.com.br",
+"checked": "2026-12-09",
+"changed": "",
+"change_note": ""
+},
+{
+"date": "",
+"item": "PL 1.680/2025: National Data Center Policy",
+"why": "Priority grid access in areas with surplus generation, and defence and public-security data kept in Brazil. The rapporteur dropped the tax exemption. Awaiting a rapporteur in the Finance and Tax Committee, then the Justice Committee and the Senate.",
+"status": "Bill",
+"source": "camara.leg.br; telesintese.com.br",
+"checked": "2026-12-09",
+"changed": "2026-12-09",
+"change_note": "Clarified that the tax exemption was dropped and a data-sovereignty clause added."
+},
+{
+"date": "",
+"item": "PL 2.338/2023: AI legal framework",
+"why": "Still awaiting the rapporteur's report in the Chamber's special committee. The government wanted a vote by December; no date is set.",
+"status": "Bill",
+"source": "monitor.lcfconsulting.com.br",
+"checked": "2026-12-09",
+"changed": "",
+"change_note": ""
+}
+]

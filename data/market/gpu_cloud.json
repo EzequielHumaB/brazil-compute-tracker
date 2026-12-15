@@ -1,0 +1,5 @@
+[
+ {"provider":"AWS","region":"sa-east-1 (São Paulo)","h100":"Yes","h200":"No","b200":"No","source":"spheron.network"},
+ {"provider":"Google Cloud","region":"southamerica-east1 (Osasco)","h100":"No","h200":"No","b200":"No","source":"spheron.network"},
+ {"provider":"Microsoft Azure","region":"Brazil South","h100":"Not published","h200":"Not published","b200":"Not published","source":"spheron.network"}
+]

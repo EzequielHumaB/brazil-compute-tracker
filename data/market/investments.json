@@ -1,0 +1,8 @@
+[
+ {"project":"Pecém data center hub","investor":"ByteDance (TikTok), Omnia, Casa dos Ventos","kind":"Private","location":"Pecém, CE","usd_bn":9.8,"horizon":"Ops Q3 2027","mw":200,"source":"newenergyevents.com"},
+ {"project":"Brazilian AI Plan (PBIA)","investor":"Federal government","kind":"Public","location":"National","usd_bn":4.4,"horizon":"2024–2028","mw":null,"source":"tiinside.com.br"},
+ {"project":"Cloud and AI expansion","investor":"Microsoft","kind":"Private","location":"São Paulo state","usd_bn":2.7,"horizon":"3 years","mw":null,"source":"datacenterdynamics.com"},
+ {"project":"AWS São Paulo expansion","investor":"Amazon Web Services","kind":"Private","location":"São Paulo state","usd_bn":1.8,"horizon":"Through 2034","mw":null,"source":"datacenterdynamics.com"},
+ {"project":"Campinas exascale system","investor":"São Paulo state + private partners","kind":"Public","location":"Campinas, SP","usd_bn":0.6,"horizon":"Tender 2028","mw":11,"source":"brazilianfinance.com"},
+ {"project":"AI supercomputer + national cloud package","investor":"Federal government (FNDCT)","kind":"Public","location":"Natal, RN and Rio de Janeiro","usd_bn":0.443,"horizon":"Ops Jul 2027","mw":null,"source":"riotimesonline.com"}
+]

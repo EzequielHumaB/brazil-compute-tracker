@@ -1,0 +1,12 @@
+[
+ {"date":"2024-07","event":"Brazilian AI Plan (PBIA) launched with up to ~US$4.4bn over four years","status":"Done"},
+ {"date":"2025-07","event":"Santos Dumont upgrade completed at LNCC (18.85 PF)","status":"Done"},
+ {"date":"2025-09","event":"Redata data center tax regime issued as Provisional Measure 1,318","status":"Done"},
+ {"date":"2026-01","event":"Construction starts on the 200 MW Pecém hub in Ceará","status":"Done"},
+ {"date":"2026-02","event":"MP 1,318 lapses; Redata reintroduced as Bill 278/2026","status":"Done"},
+ {"date":"2026-08","event":"US$443M package for an AI supercomputer in Natal and a national cloud","status":"Done"},
+ {"date":"2026-09","event":"Redata signed into law (Law 15,504/2026)","status":"Done"},
+ {"date":"2027-07","event":"Natal AI supercomputer expected to begin operations","status":"Expected"},
+ {"date":"2027-09","event":"Pecém hub expected to begin operations","status":"Expected"},
+ {"date":"2028-01","event":"Public tender for the Campinas exascale system","status":"Expected"}
+]
